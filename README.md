@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Shariar Ahmed 👋
+# Hi, I'm Saeid Hassan Sohag 👋
 
-<a href="https://github.com/shariar165">
+<a href="https://github.com/saeidhassan-gif">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Software+Engineering+student+%40+DIU;Full-stack+%26+applied+AI+developer;Building+verifiable+AI+in+Bangla+%2B+English;Space+sims+grounded+in+real+NASA+data" alt="Typing intro" />
 </a>
 
@@ -22,7 +22,7 @@ crop advice for farmers, safety tools for students, and space simulations ground
 ## 🧭 About me
 
 ```yaml
-name:        Shariar Ahmed
+name:        Saeid Hassan Sohag
 studying:    Software Engineering @ Daffodil International University
 based_in:    Bangladesh 🇧🇩
 languages:   [Bangla, English]
